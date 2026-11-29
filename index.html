@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="沖縄の通信サービスを探せる企業サイトのデモ。サービス、ニュース、運用情報をまとめて確認できます。">
+<title>ISLAND LINK | 通信サービスサイトのデモ</title>
+<style>
+:root{--ink:#112c32;--muted:#496468;--teal:#00645c;--mint:#cbf4df;--paper:#f6faf8;--line:#d8e5e0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font:1rem/1.7 system-ui,"Yu Gothic",sans-serif}a{color:inherit}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b64e13;outline-offset:4px}section{scroll-margin-top:6rem}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.header{position:sticky;top:0;background:#fff;z-index:2;border-bottom:1px solid var(--line)}.header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}.brand{font-size:1.18rem;font-weight:900;letter-spacing:.12em;text-decoration:none;white-space:nowrap}.brand::before{content:"";display:inline-block;background:var(--teal);width:1em;height:1em;border-radius:50% 50% 50% 0;margin-right:.55em;vertical-align:-.09em}.nav{display:flex;gap:22px;align-items:center}.nav a{text-decoration:none;font-weight:700;font-size:.92rem}.nav a:hover{text-decoration:underline}.menu{display:none}.hero{background:#103b3c;color:white}.hero .wrap{width:min(1440px,100%);display:grid;grid-template-columns:1fr 1fr;min-height:480px}.hero-text{padding:70px max(24px,calc((100vw - 1120px)/2)) 64px;padding-right:30px;align-self:center}.hero img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}.label{color:var(--teal);font-size:.82rem;font-weight:800;letter-spacing:.14em;margin:0}.hero .label{color:#a8efce}.hero h1{font-size:clamp(2.6rem,5vw,5.2rem);line-height:1.15;margin:18px 0 22px;letter-spacing:.02em}.hero p:not(.label){color:#d8efeb}.cta{display:inline-block;text-decoration:none;background:var(--mint);color:var(--ink);font-weight:800;padding:11px 22px;border-radius:5px;margin-top:10px}.cta:hover{background:#a4eacb}.band{background:#e9f7f0;padding:14px 0}.band .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}.band a{font-weight:750}.section{padding:62px 0}.pale{background:var(--paper)}h2{font-size:clamp(1.7rem,4vw,2.65rem);line-height:1.2;margin:5px 0 24px}h3{margin:0 0 8px;line-height:1.4}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.tabs button,.menu{border:1px solid #8bad9f;background:#fff;color:var(--ink);border-radius:5px;padding:7px 15px;font-size:.93rem;font-weight:700}.tabs button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-top:4px solid var(--teal);padding:20px;border-radius:6px}.card p{color:var(--muted);margin:0 0 12px}.card a{font-weight:700;color:var(--teal)}.records{padding:0;list-style:none;margin:0}.records li{border-top:1px solid var(--line);padding:14px 0}.records li:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700}summary time{font-size:.9rem;color:var(--muted);margin:0 10px 0 5px}.kind{display:inline-block;background:#dff3e9;padding:1px 7px;margin-right:9px;border-radius:3px;font-size:.87rem}.records p{margin:8px 0 0 20px;color:var(--muted)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:36px}.more{display:inline-block;margin-top:16px;color:var(--teal);font-weight:700}.contact{background:#103b3c;color:#fff}.contact .label{color:#a8efce}.contact .card{color:var(--ink);border-top-color:#9bebc8}.footer{padding:24px 0;background:#09282c;color:#d6efea;font-size:.88rem}.footer .wrap{display:flex;flex-wrap:wrap;gap:12px 22px}.footer p{margin:0}.skip{position:fixed;top:8px;left:8px;z-index:3;background:white;padding:10px;transform:translateY(-200%)}.skip:focus{transform:none}
+@media(max-width:850px){.hero-text{padding-left:24px}.columns{grid-template-columns:1fr}.nav{gap:12px}}@media(max-width:680px){.wrap{width:calc(100% - 32px)}.header .wrap{min-height:62px}.menu{display:block}.nav{display:none;position:absolute;inset:100% 0 auto;background:white;padding:16px 24px;border-bottom:1px solid var(--line)}.nav.open{display:grid}.hero .wrap,.grid{grid-template-columns:1fr}.hero-text{padding:42px 20px}.hero img{min-height:0;height:235px}.section{padding:42px 0}.band .wrap{gap:4px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">本文へ移動</a>
+<header class="header"><div class="wrap"><a class="brand" href="#top">ISLAND LINK</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">メニュー</button><nav id="navigation" class="nav" aria-label="メインメニュー"><a href="#services">サービス</a><a href="#news">お知らせ</a><a href="#status">運用情報</a><a href="#about">サイトについて</a><a href="#contact">お問い合わせ</a></nav></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title"><div class="wrap"><div class="hero-text"><p class="label">通信サービスサイトのデモ</p><h1 id="hero-title">島の仕事に、<br>確かな通信を。</h1><p>拠点間ネットワークからクラウド活用まで。<br>事業に合う通信サービスを探せます。</p><a class="cta" href="#services">サービスを探す</a></div><img src="https://images.unsplash.com/photo-1709984162101-3329f4ef1016?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="沖縄・真栄田岬の海と岩場" width="900" height="650" fetchpriority="high"></div></section>
+<div class="band"><div class="wrap"><span>通信の不具合や工事予定を確認する</span><a href="#status">障害・メンテナンス情報</a></div></div>
+<section class="section pale" id="services"><div class="wrap"><p class="label">SERVICES</p><h2>サービスを探す</h2><div id="service-tabs" class="tabs" role="group" aria-label="サービスの探し方"><button type="button" aria-pressed="true" data-filter="needs">課題から探す</button><button type="button" aria-pressed="false" data-filter="categories">カテゴリーから探す</button></div><div id="service-results" class="grid" aria-live="polite"></div><a class="more" href="https://www.otnet.co.jp/service/">OTNet公式のサービス一覧</a></div></section>
+<section class="section"><div class="wrap columns"><section id="news"><p class="label">NEWS</p><h2>お知らせ</h2><div id="news-tabs" class="tabs" role="group" aria-label="お知らせの分類"></div><ul class="records" id="news-results" aria-live="polite"></ul><a class="more" href="https://www.otnet.co.jp/topics/">OTNet公式のお知らせ一覧</a></section><section id="status"><p class="label">OPERATIONS</p><h2>障害・メンテナンス</h2><div id="status-tabs" class="tabs" role="group" aria-label="運用情報の分類"></div><ul class="records" id="status-results" aria-live="polite"></ul><a class="more" href="https://www.otnet.co.jp/emergency/">OTNet公式の運用情報一覧</a></section></div></section>
+<section class="section pale" id="about"><div class="wrap"><p class="label">ABOUT</p><h2>サイトについて</h2><p>ISLAND LINKは、OTNetの公開サイトを参考にした非公式のデモです。お知らせと運用情報には操作確認用のサンプルを掲載しています。</p><a class="more" href="https://www.otnet.co.jp/company/">OTNet公式の会社情報</a></div></section>
+<section class="section contact" id="contact"><div class="wrap"><p class="label">CONTACT</p><h2>お問い合わせ</h2><div class="grid"><div class="card"><h3>サービス資料</h3><p>サービスの内容や資料を確認できます。</p><a href="https://www.otnet.co.jp/service/">OTNet公式のサービス情報</a></div><div class="card"><h3>Webで相談</h3><p>サービスや契約に関するご相談はこちら。</p><a href="https://www.otnet.co.jp/contact/">OTNet公式のWeb窓口</a></div><div class="card"><h3>電話窓口</h3><p>ご利用中のサービスに応じた窓口をご確認ください。</p><a href="https://www.otnet.co.jp/sitemap/">OTNet公式の窓口案内</a></div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><p>ISLAND LINK · 非公式デモ</p><a href="#top">ページ上部へ</a><a href="https://unsplash.com/photos/3DXiXdMMDl4">写真　Roméo A. / Unsplash</a></div></footer>
+<script>
+const services = {
+ needs: [['拠点同士をつなぎたい','複数拠点を結ぶネットワークを検討する。'],['インターネットを使いたい','業務用の回線やWi-Fi環境を検討する。'],['通信を安全にしたい','ネットワークや端末の保護を検討する。'],['電話環境を整えたい','オフィスの電話や通話環境を見直す。'],['定型作業を減らしたい','帳票の電子化や作業の自動化を検討する。'],['社外から仕事をしたい','リモート接続とファイル共有を検討する。']],
+ categories: [['ネットワーク','拠点間接続やVPN。'],['インターネット','法人向けインターネット回線。'],['セキュリティ','端末保護や安全な接続。'],['クラウド','クラウド接続やストレージ。'],['音声・電話','オフィス電話や迷惑電話対策。'],['DXソリューション','作業の自動化や帳票の電子化。']]
+};
+const news = [
+ ['2026-10-30','ニュースリリース','法人向けサービス資料を更新しました','回線の比較や導入時の確認事項をまとめた資料についてのサンプルです。'],
+ ['2026-10-15','お知らせ','窓口の受付時間について','受付時間の変更を案内するサンプルです。'],
+ ['2026-09-29','お知らせ','サービス情報の掲載内容を更新しました','サービス一覧の更新を案内するサンプルです。']
+];
+const status = [
+ ['2026-11-26','機器故障関連','通信設備の障害から復旧しました','影響範囲と復旧状況を掲載するサンプルです。'],
+ ['2026-11-21','工事・メンテナンス','通信設備の点検を予定しています','作業予定とサービスへの影響を掲載するサンプルです。'],
+ ['2026-09-26','災害関連','台風接近時の通信に関するご案内','災害時の案内を掲載するサンプルです。']
+];
+function element(tag, text, className) {
+ const node = document.createElement(tag);
+ if (text) node.textContent = text;
+ if (className) node.className = className;
+ return node;
+}
+function bindFilters(group, render) {
+ const buttons = Array.from(group.querySelectorAll('button'));
+ function select(button) {
+  buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  render(button.dataset.filter);
+ }
+ buttons.forEach(button => button.addEventListener('click', () => select(button)));
+ select(buttons[0]);
+}
+bindFilters(document.querySelector('#service-tabs'), filter => {
+ const cards = services[filter].map(([title, description]) => {
+  const card = element('article', '', 'card');
+  card.append(element('h3', title), element('p', description));
+  return card;
+ });
+ document.querySelector('#service-results').replaceChildren(...cards);
+});
+function initRecords(id, records, filters) {
+ const group = document.querySelector('#' + id + '-tabs');
+ const list = document.querySelector('#' + id + '-results');
+ for (const label of filters) {
+  const button = element('button', label);
+  button.type = 'button';
+  button.dataset.filter = label;
+  group.append(button);
+ }
+ bindFilters(group, filter => {
+  const rows = records.filter(record => filter === 'すべて' || record[1] === filter);
+  list.replaceChildren(...rows.map(([date, kind, title, body]) => {
+   const item = element('li');
+   const details = element('details');
+   const summary = element('summary');
+   const time = element('time', date.replaceAll('-', '.'));
+   time.dateTime = date;
+   summary.append(time, element('span', kind, 'kind'), element('span', title));
+   details.append(summary, element('p', body));
+   item.append(details);
+   return item;
+  }));
+ });
+}
+initRecords('news', news, ['すべて','お知らせ','ニュースリリース']);
+initRecords('status', status, ['すべて','災害関連','機器故障関連','工事・メンテナンス']);
+const menu = document.querySelector('.menu');
+const navigation = document.querySelector('#navigation');
+function setMenu(open) {
+ menu.setAttribute('aria-expanded', String(open));
+ navigation.classList.toggle('open', open);
+}
+menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+navigation.addEventListener('click', event => {
+ if (event.target.closest('a')) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+ if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+  setMenu(false);
+  menu.focus();
+ }
+});
+</script>
+</body>
+</html>
