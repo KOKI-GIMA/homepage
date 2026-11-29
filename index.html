@@ -8,20 +8,29 @@
 <style>
 :root{--ink:#112c32;--muted:#496468;--teal:#00645c;--mint:#cbf4df;--paper:#f6faf8;--line:#d8e5e0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font:1rem/1.7 system-ui,"Yu Gothic",sans-serif}a{color:inherit}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b64e13;outline-offset:4px}section{scroll-margin-top:6rem}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.header{position:sticky;top:0;background:#fff;z-index:2;border-bottom:1px solid var(--line)}.header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:16px}.brand{font-size:1.18rem;font-weight:900;letter-spacing:.12em;text-decoration:none;white-space:nowrap}.brand::before{content:"";display:inline-block;background:var(--teal);width:1em;height:1em;border-radius:50% 50% 50% 0;margin-right:.55em;vertical-align:-.09em}.nav{display:flex;gap:22px;align-items:center}.nav a{text-decoration:none;font-weight:700;font-size:.92rem}.nav a:hover{text-decoration:underline}.menu{display:none}.hero{background:#103b3c;color:white}.hero .wrap{width:min(1440px,100%);display:grid;grid-template-columns:1fr 1fr;min-height:480px}.hero-text{padding:70px max(24px,calc((100vw - 1120px)/2)) 64px;padding-right:30px;align-self:center}.hero img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}.label{color:var(--teal);font-size:.82rem;font-weight:800;letter-spacing:.14em;margin:0}.hero .label{color:#a8efce}.hero h1{font-size:clamp(2.6rem,5vw,5.2rem);line-height:1.15;margin:18px 0 22px;letter-spacing:.02em}.hero p:not(.label){color:#d8efeb}.cta{display:inline-block;text-decoration:none;background:var(--mint);color:var(--ink);font-weight:800;padding:11px 22px;border-radius:5px;margin-top:10px}.cta:hover{background:#a4eacb}.band{background:#e9f7f0;padding:14px 0}.band .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}.band a{font-weight:750}.section{padding:62px 0}.pale{background:var(--paper)}h2{font-size:clamp(1.7rem,4vw,2.65rem);line-height:1.2;margin:5px 0 24px}h3{margin:0 0 8px;line-height:1.4}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.tabs button,.menu{border:1px solid #8bad9f;background:#fff;color:var(--ink);border-radius:5px;padding:7px 15px;font-size:.93rem;font-weight:700}.tabs button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:white;border:1px solid var(--line);border-top:4px solid var(--teal);padding:20px;border-radius:6px}.card p{color:var(--muted);margin:0 0 12px}.card a{font-weight:700;color:var(--teal)}.records{padding:0;list-style:none;margin:0}.records li{border-top:1px solid var(--line);padding:14px 0}.records li:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700}summary time{font-size:.9rem;color:var(--muted);margin:0 10px 0 5px}.kind{display:inline-block;background:#dff3e9;padding:1px 7px;margin-right:9px;border-radius:3px;font-size:.87rem}.records p{margin:8px 0 0 20px;color:var(--muted)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:36px}.more{display:inline-block;margin-top:16px;color:var(--teal);font-weight:700}.contact{background:#103b3c;color:#fff}.contact .label{color:#a8efce}.contact .card{color:var(--ink);border-top-color:#9bebc8}.footer{padding:24px 0;background:#09282c;color:#d6efea;font-size:.88rem}.footer .wrap{display:flex;flex-wrap:wrap;gap:12px 22px}.footer p{margin:0}.skip{position:fixed;top:8px;left:8px;z-index:3;background:white;padding:10px;transform:translateY(-200%)}.skip:focus{transform:none}
 @media(max-width:850px){.hero-text{padding-left:24px}.columns{grid-template-columns:1fr}.nav{gap:12px}}@media(max-width:680px){.wrap{width:calc(100% - 32px)}.header .wrap{min-height:62px}.menu{display:block}.nav{display:none;position:absolute;inset:100% 0 auto;background:white;padding:16px 24px;border-bottom:1px solid var(--line)}.nav.open{display:grid}.hero .wrap,.grid{grid-template-columns:1fr}.hero-text{padding:42px 20px}.hero img{min-height:0;height:235px}.section{padding:42px 0}.band .wrap{gap:4px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero-art{min-height:360px;background:radial-gradient(ellipse at 74% 12%,#fff9cb 0 3%,transparent 3.4%),radial-gradient(ellipse at 95% -25%,#d2f7dc 0 28%,transparent 28.4%),repeating-radial-gradient(ellipse at 100% 100%,transparent 0 26px,#c3f7e23b 27px 28px,transparent 29px 49px),linear-gradient(145deg,#087479,#27ab9b 56%,#a0e8ba);border-radius:0 0 0 70px}.hero h1{letter-spacing:.04em}.hero .wrap{min-height:450px}.card details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.card details p{margin-top:8px}.contact-layout{display:grid;grid-template-columns:3fr 2fr;gap:18px;align-items:start}#inquiry label{display:block;font-weight:700;margin-top:14px}#inquiry select,#inquiry textarea{display:block;width:100%;padding:9px;font:inherit;border:1px solid #8bad9f;border-radius:4px;background:#fff;color:var(--ink)}button.cta{border:0}dialog{width:min(520px,calc(100% - 32px));border:1px solid var(--line);border-radius:8px;padding:24px;color:var(--ink)}dialog::backdrop{background:#09282cb5}dialog button{padding:6px 12px}#preview-message{white-space:pre-wrap;overflow-wrap:anywhere;max-height:40vh;overflow:auto}#inquiry-status:not(:empty){margin-top:12px}@media(max-width:680px){.hero-art{min-height:200px;border-radius:0}.contact-layout{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へ移動</a>
-<header class="header"><div class="wrap"><a class="brand" href="#top">ISLAND LINK</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">メニュー</button><nav id="navigation" class="nav" aria-label="メインメニュー"><a href="#services">サービス</a><a href="#news">お知らせ</a><a href="#status">運用情報</a><a href="#about">サイトについて</a><a href="#contact">お問い合わせ</a></nav></div></header>
+<header class="header"><div class="wrap"><a class="brand" href="#top">ISLAND LINK</a><button class="menu" type="button" aria-expanded="false" aria-controls="navigation">メニュー</button><nav id="navigation" class="nav" aria-label="メインメニュー"><a href="#services">サービス</a><a href="#news">お知らせ</a><a href="#status">運用情報</a><a href="#resources">資料</a><a href="#about">サイトについて</a><a href="#contact">お問い合わせ</a></nav></div></header>
 <main id="main">
-<section class="hero" aria-labelledby="hero-title"><div class="wrap"><div class="hero-text"><p class="label">通信サービスサイトのデモ</p><h1 id="hero-title">島の仕事に、<br>確かな通信を。</h1><p>拠点間ネットワークからクラウド活用まで。<br>事業に合う通信サービスを探せます。</p><a class="cta" href="#services">サービスを探す</a></div><img src="https://images.unsplash.com/photo-1709984162101-3329f4ef1016?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="沖縄・真栄田岬の海と岩場" width="900" height="650" fetchpriority="high"></div></section>
+<section class="hero" aria-labelledby="hero-title"><div class="wrap"><div class="hero-text"><p class="label">通信サービスサイトのデモ</p><h1 id="hero-title">島の仕事に、<br>確かな通信を。</h1><p>拠点間ネットワークからクラウド活用まで。<br>事業に合う通信サービスを探せます。</p><a class="cta" href="#services">サービスを探す</a></div><div class="hero-art" aria-hidden="true"></div></div></section>
 <div class="band"><div class="wrap"><span>通信の不具合や工事予定を確認する</span><a href="#status">障害・メンテナンス情報</a></div></div>
-<section class="section pale" id="services"><div class="wrap"><p class="label">SERVICES</p><h2>サービスを探す</h2><div id="service-tabs" class="tabs" role="group" aria-label="サービスの探し方"><button type="button" aria-pressed="true" data-filter="needs">課題から探す</button><button type="button" aria-pressed="false" data-filter="categories">カテゴリーから探す</button></div><div id="service-results" class="grid" aria-live="polite"></div><a class="more" href="https://www.otnet.co.jp/service/">OTNet公式のサービス一覧</a></div></section>
-<section class="section"><div class="wrap columns"><section id="news"><p class="label">NEWS</p><h2>お知らせ</h2><div id="news-tabs" class="tabs" role="group" aria-label="お知らせの分類"></div><ul class="records" id="news-results" aria-live="polite"></ul><a class="more" href="https://www.otnet.co.jp/topics/">OTNet公式のお知らせ一覧</a></section><section id="status"><p class="label">OPERATIONS</p><h2>障害・メンテナンス</h2><div id="status-tabs" class="tabs" role="group" aria-label="運用情報の分類"></div><ul class="records" id="status-results" aria-live="polite"></ul><a class="more" href="https://www.otnet.co.jp/emergency/">OTNet公式の運用情報一覧</a></section></div></section>
-<section class="section pale" id="about"><div class="wrap"><p class="label">ABOUT</p><h2>サイトについて</h2><p>ISLAND LINKは、OTNetの公開サイトを参考にした非公式のデモです。お知らせと運用情報には操作確認用のサンプルを掲載しています。</p><a class="more" href="https://www.otnet.co.jp/company/">OTNet公式の会社情報</a></div></section>
-<section class="section contact" id="contact"><div class="wrap"><p class="label">CONTACT</p><h2>お問い合わせ</h2><div class="grid"><div class="card"><h3>サービス資料</h3><p>サービスの内容や資料を確認できます。</p><a href="https://www.otnet.co.jp/service/">OTNet公式のサービス情報</a></div><div class="card"><h3>Webで相談</h3><p>サービスや契約に関するご相談はこちら。</p><a href="https://www.otnet.co.jp/contact/">OTNet公式のWeb窓口</a></div><div class="card"><h3>電話窓口</h3><p>ご利用中のサービスに応じた窓口をご確認ください。</p><a href="https://www.otnet.co.jp/sitemap/">OTNet公式の窓口案内</a></div></div></div></section>
+<section class="section pale" id="services"><div class="wrap"><p class="label">SERVICES</p><h2>サービスを探す</h2><div id="service-tabs" class="tabs" role="group" aria-label="サービスの探し方"><button type="button" aria-pressed="true" data-filter="needs">課題から探す</button><button type="button" aria-pressed="false" data-filter="categories">カテゴリーから探す</button></div><div id="service-results" class="grid" aria-live="polite"></div></div></section>
+<section class="section"><div class="wrap columns"><section id="news"><p class="label">NEWS</p><h2>お知らせ</h2><div id="news-tabs" class="tabs" role="group" aria-label="お知らせの分類"></div><ul class="records" id="news-results" aria-live="polite"></ul></section><section id="status"><p class="label">OPERATIONS</p><h2>障害・メンテナンス</h2><div id="status-tabs" class="tabs" role="group" aria-label="運用情報の分類"></div><ul class="records" id="status-results" aria-live="polite"></ul></section></div></section>
+<section class="section pale" id="about"><div class="wrap"><p class="label">ABOUT</p><h2>サイトについて</h2><p>ISLAND LINKは、OTNetの公開サイトを参考にした非公式のデモです。お知らせと運用情報には操作確認用のサンプルを掲載しています。</p></div></section>
+<section class="section pale" id="resources"><div class="wrap"><p class="label">RESOURCES</p><h2>サービス資料</h2><div class="grid">
+<article class="card"><h3>回線選定チェックリスト</h3><p>拠点数、利用人数、必要な通信速度を整理できます。</p><details><summary>資料を見る</summary><ul><li>利用する拠点と端末の数</li><li>ビデオ会議やファイル転送の頻度</li><li>障害時の予備回線と復旧要件</li></ul></details></article>
+<article class="card"><h3>セキュリティ確認表</h3><p>端末とネットワークの運用要件を確認できます。</p><details><summary>資料を見る</summary><ul><li>接続を許可する端末と利用者</li><li>多要素認証と管理権限の見直し</li><li>更新、バックアップ、ログの確認担当</li></ul></details></article>
+<article class="card"><h3>導入準備ガイド</h3><p>導入から切り替えまでの手順を確認できます。</p><details><summary>資料を見る</summary><ol><li>利用条件と予算を整理する</li><li>設置場所と工事日程を確認する</li><li>切り替え前に接続テストを行う</li></ol></details></article>
+</div></div></section>
+<section class="section contact" id="contact"><div class="wrap"><p class="label">CONTACT</p><h2>お問い合わせ</h2>
+<div class="contact-layout"><form id="inquiry" class="card"><h3>Webお問い合わせ</h3><p>デモフォームです。入力内容の確認と保存をこのブラウザ内で試せます。</p><label>お問い合わせ種別<select name="topic" required><option value="">選択してください</option><option>サービスの導入</option><option>ご利用中の回線</option><option>障害・メンテナンス</option><option>その他</option></select></label><label>お問い合わせ内容<textarea name="message" rows="4" maxlength="2000" required></textarea></label><button type="submit" class="cta">入力内容を確認</button><div id="inquiry-status" role="status"></div></form>
+<div class="card"><h3>よくあるご質問</h3><details><summary>回線の選び方は？</summary><p>拠点数、用途、利用人数を整理し、<a href="#resources">回線選定チェックリスト</a>をご覧ください。</p></details><details><summary>通信に不具合があるときは？</summary><p><a href="#status">障害・メンテナンス情報</a>で、掲載中のサンプル情報を確認できます。</p></details></div></div></div></section>
+<dialog id="confirmation" aria-labelledby="confirmation-title"><h2 id="confirmation-title">お問い合わせ内容の確認</h2><p id="preview-topic"></p><p id="preview-message"></p><p>内容はこのブラウザに保存されます。</p><form method="dialog"><button value="edit">入力に戻る</button><button value="save">この端末に保存</button></form></dialog>
 </main>
-<footer class="footer"><div class="wrap"><p>ISLAND LINK · 非公式デモ</p><a href="#top">ページ上部へ</a><a href="https://unsplash.com/photos/3DXiXdMMDl4">写真　Roméo A. / Unsplash</a></div></footer>
+<footer class="footer"><div class="wrap"><p>ISLAND LINK · 非公式デモ</p><a href="#top">ページ上部へ</a></div></footer>
 <script>
 const services = {
  needs: [['拠点同士をつなぎたい','複数拠点を結ぶネットワークを検討する。'],['インターネットを使いたい','業務用の回線やWi-Fi環境を検討する。'],['通信を安全にしたい','ネットワークや端末の保護を検討する。'],['電話環境を整えたい','オフィスの電話や通話環境を見直す。'],['定型作業を減らしたい','帳票の電子化や作業の自動化を検討する。'],['社外から仕事をしたい','リモート接続とファイル共有を検討する。']],
@@ -55,7 +64,21 @@ function bindFilters(group, render) {
 bindFilters(document.querySelector('#service-tabs'), filter => {
  const cards = services[filter].map(([title, description]) => {
   const card = element('article', '', 'card');
-  card.append(element('h3', title), element('p', description));
+  const details = element('details');
+  const summary = element('summary', 'サービスの詳細');
+  const index = services[filter].findIndex(service => service[0] === title);
+  const guidance = [
+   '拠点の所在地と接続先を整理し、通信経路や予備回線を確認します。',
+   '利用人数やビデオ会議の頻度をもとに、必要な帯域や無線の範囲を確認します。',
+   '保護する端末、アクセス権限、運用担当者を整理します。',
+   '現在の契約と業務に必要な機能を確認し、導入後の運用を検討します。',
+   '対象の業務と扱うデータを整理し、必要な連携や運用方法を確認します。',
+   '社外で使う端末と作業内容を確認し、接続方法や認証を検討します。'
+  ];
+  const link = element('a', '導入前の確認資料');
+  link.href = '#resources';
+  details.append(summary, element('p', guidance[index]), link);
+  card.append(element('h3', title), element('p', description), details);
   return card;
  });
  document.querySelector('#service-results').replaceChildren(...cards);
@@ -100,6 +123,45 @@ document.addEventListener('keydown', event => {
  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
   setMenu(false);
   menu.focus();
+ }
+});
+const inquiry = document.querySelector('#inquiry');
+const confirmation = document.querySelector('#confirmation');
+const inquiryStatus = document.querySelector('#inquiry-status');
+const inquiryStorageKey = 'island-link-inquiry';
+let pendingInquiry;
+try {
+ const savedInquiry = JSON.parse(localStorage.getItem(inquiryStorageKey));
+ if (savedInquiry) {
+  inquiry.elements.topic.value = savedInquiry.topic;
+  inquiry.elements.message.value = savedInquiry.message;
+  inquiryStatus.textContent = 'この端末に保存した内容を読み込みました。';
+ }
+} catch {
+ inquiryStatus.textContent = '保存した内容を読み込めませんでした。';
+}
+inquiry.addEventListener('submit', event => {
+ event.preventDefault();
+ const values = new FormData(inquiry);
+ const message = String(values.get('message')).trim();
+ if (!message) {
+  inquiryStatus.textContent = 'お問い合わせ内容を入力してください。';
+  inquiry.elements.message.focus();
+  return;
+ }
+ pendingInquiry = {topic: values.get('topic'), message};
+ document.querySelector('#preview-topic').textContent = pendingInquiry.topic;
+ document.querySelector('#preview-message').textContent = pendingInquiry.message;
+ confirmation.returnValue = '';
+ confirmation.showModal();
+});
+confirmation.addEventListener('close', () => {
+ if (confirmation.returnValue !== 'save') return;
+ try {
+  localStorage.setItem(inquiryStorageKey, JSON.stringify(pendingInquiry));
+  inquiryStatus.textContent = 'お問い合わせ内容をこの端末に保存しました。';
+ } catch {
+  inquiryStatus.textContent = 'このブラウザの設定により保存できませんでした。';
  }
 });
 </script>
