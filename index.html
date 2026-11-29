@@ -62,22 +62,23 @@ function bindFilters(group, render) {
  select(buttons[0]);
 }
 bindFilters(document.querySelector('#service-tabs'), filter => {
- const cards = services[filter].map(([title, description]) => {
+ const cards = services[filter].map(([title, description], index) => {
   const card = element('article', '', 'card');
   const details = element('details');
   const summary = element('summary', 'サービスの詳細');
-  const index = services[filter].findIndex(service => service[0] === title);
+  const guidanceIndex = filter === 'categories' ? [0, 1, 2, 6, 3, 4] : [0, 1, 2, 3, 4, 5];
   const guidance = [
    '拠点の所在地と接続先を整理し、通信経路や予備回線を確認します。',
    '利用人数やビデオ会議の頻度をもとに、必要な帯域や無線の範囲を確認します。',
    '保護する端末、アクセス権限、運用担当者を整理します。',
    '現在の契約と業務に必要な機能を確認し、導入後の運用を検討します。',
    '対象の業務と扱うデータを整理し、必要な連携や運用方法を確認します。',
-   '社外で使う端末と作業内容を確認し、接続方法や認証を検討します。'
+   '社外で使う端末と作業内容を確認し、接続方法や認証を検討します。',
+   'クラウドに移すデータを確認し、接続方式、保存容量、バックアップを検討します。'
   ];
   const link = element('a', '導入前の確認資料');
   link.href = '#resources';
-  details.append(summary, element('p', guidance[index]), link);
+  details.append(summary, element('p', guidance[guidanceIndex[index]]), link);
   card.append(element('h3', title), element('p', description), details);
   return card;
  });
